@@ -1,0 +1,5 @@
+# Dependencies of the CPU-only unit tests and of tools/build_notebook.py.
+# The full pipeline runs in the Kaggle environment described in the README.
+numpy
+tqdm
+pytest

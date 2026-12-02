@@ -1,0 +1,13 @@
+ARC Prize 2025 Solution
+Copyright 2025 Haoran Ma
+
+This project is derived from the Kaggle ARC Prize 2024 submission code by
+Daniel Franzen and Jan Disselhoff ("the ARChitects"), available at
+https://github.com/da-fr/arc-prize-2024 under the Apache License, Version 2.0.
+That project carries the following notice:
+
+    Kaggle ARC Prize 2024 Submission Code
+    Copyright 2024 Daniel Franzen and Jan Disselhoff
+
+The header of every source file states whether the file was modified and
+summarizes the changes.
